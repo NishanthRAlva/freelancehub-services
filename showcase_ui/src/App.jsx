@@ -1,7 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import Header from './header/Header'
 import './App.css'
-
+import Services from "./services/Services";
 function Home() {
   return (
     <main className="main">
@@ -39,6 +39,7 @@ function App() {
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Services />
       </Routes>
     </>
   )
